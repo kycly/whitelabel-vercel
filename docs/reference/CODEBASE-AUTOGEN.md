@@ -11,12 +11,12 @@
 
 | Metrique | Valeur |
 |---|---:|
-| Fichiers code scannes | 95 |
+| Fichiers code scannes | 96 |
 | Routes detectees | 21 |
 | Hooks detectes | 0 |
 | Composants detectes | 22 |
 | Exports detectes | 162 |
-| Fichiers de tests detectes | 18 |
+| Fichiers de tests detectes | 19 |
 | Variables d'environnement detectees | 10 |
 
 ## Scripts npm/pnpm (package.json)
@@ -282,6 +282,7 @@ _Aucun hook detecte._
 - app/api/kyc/session/[sessionId]/detail/route.test.ts
 - app/api/kyc/session/[sessionId]/images/[side]/route.test.ts
 - scripts/__tests__/check-doc-drift-refs.test.ts
+- scripts/__tests__/dependency-resolution.test.ts
 - scripts/__tests__/drift-classification.test.ts
 - scripts/__tests__/fail-open.test.ts
 - src/auth/cognito.test.ts
